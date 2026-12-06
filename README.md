@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartheekputti/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kartheekputti/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/Kartheekputti/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Kartheekputti/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Math
 |  |
@@ -23,4 +24,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kartheekputti/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/Kartheekputti/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
+## Two Pointers
+|  |
+| ------- |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/Kartheekputti/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
+## Greedy
+|  |
+| ------- |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/Kartheekputti/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 <!---LeetCode Topics End-->
