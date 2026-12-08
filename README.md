@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartheekputti/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kartheekputti/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [2256-minimum-average-difference](https://github.com/Kartheekputti/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Kartheekputti/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Kartheekputti/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Math
@@ -42,4 +43,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kartheekputti/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Kartheekputti/Leetcode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
