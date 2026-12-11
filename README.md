@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kartheekputti/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Kartheekputti/Leetcode/tree/master/0535-encode-and-decode-tinyurl) |
+| [1079-letter-tile-possibilities](https://github.com/Kartheekputti/Leetcode/tree/master/1079-letter-tile-possibilities) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kartheekputti/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Dynamic Programming
 |  |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kartheekputti/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Kartheekputti/Leetcode/tree/master/0535-encode-and-decode-tinyurl) |
+| [1079-letter-tile-possibilities](https://github.com/Kartheekputti/Leetcode/tree/master/1079-letter-tile-possibilities) |
 ## Design
 |  |
 | ------- |
@@ -66,4 +68,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kartheekputti/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [1079-letter-tile-possibilities](https://github.com/Kartheekputti/Leetcode/tree/master/1079-letter-tile-possibilities) |
+## Counting
+|  |
+| ------- |
+| [1079-letter-tile-possibilities](https://github.com/Kartheekputti/Leetcode/tree/master/1079-letter-tile-possibilities) |
 <!---LeetCode Topics End-->
