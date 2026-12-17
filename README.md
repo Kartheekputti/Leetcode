@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartheekputti/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kartheekputti/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/Kartheekputti/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Kartheekputti/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [2256-minimum-average-difference](https://github.com/Kartheekputti/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Kartheekputti/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3731-find-missing-elements](https://github.com/Kartheekputti/Leetcode/tree/master/3731-find-missing-elements) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Kartheekputti/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Kartheekputti/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Enumeration
 |  |
 | ------- |
