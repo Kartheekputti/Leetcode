@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kartheekputti/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0052-n-queens-ii](https://github.com/Kartheekputti/Leetcode/tree/master/0052-n-queens-ii) |
 | [1079-letter-tile-possibilities](https://github.com/Kartheekputti/Leetcode/tree/master/1079-letter-tile-possibilities) |
 ## Counting
 |  |
@@ -124,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Kartheekputti/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/Kartheekputti/Leetcode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
