@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/Kartheekputti/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartheekputti/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kartheekputti/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0525-contiguous-array](https://github.com/Kartheekputti/Leetcode/tree/master/0525-contiguous-array) |
 | [0643-maximum-average-subarray-i](https://github.com/Kartheekputti/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Kartheekputti/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Kartheekputti/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -72,11 +73,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Kartheekputti/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/Kartheekputti/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0525-contiguous-array](https://github.com/Kartheekputti/Leetcode/tree/master/0525-contiguous-array) |
 | [2256-minimum-average-difference](https://github.com/Kartheekputti/Leetcode/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kartheekputti/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0525-contiguous-array](https://github.com/Kartheekputti/Leetcode/tree/master/0525-contiguous-array) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Kartheekputti/Leetcode/tree/master/0535-encode-and-decode-tinyurl) |
 | [1079-letter-tile-possibilities](https://github.com/Kartheekputti/Leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Kartheekputti/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
