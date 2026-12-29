@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [1411-number-of-ways-to-paint-n-3-grid](https://github.com/Kartheekputti/Leetcode/tree/master/1411-number-of-ways-to-paint-n-3-grid) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kartheekputti/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Kartheekputti/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/Kartheekputti/Leetcode/tree/master/2262-total-appeal-of-a-string) |
@@ -155,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Kartheekputti/Leetcode/tree/master/3894-traffic-signal-color) |
+## Graph Coloring
+|  |
+| ------- |
+| [1411-number-of-ways-to-paint-n-3-grid](https://github.com/Kartheekputti/Leetcode/tree/master/1411-number-of-ways-to-paint-n-3-grid) |
 <!---LeetCode Topics End-->
