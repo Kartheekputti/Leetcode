@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/Kartheekputti/Leetcode/tree/master/0525-contiguous-array) |
 | [0643-maximum-average-subarray-i](https://github.com/Kartheekputti/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Kartheekputti/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/Kartheekputti/Leetcode/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Kartheekputti/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/Kartheekputti/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Kartheekputti/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Kartheekputti/Leetcode/tree/master/0134-gas-station) |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/Kartheekputti/Leetcode/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kartheekputti/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Kartheekputti/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kartheekputti/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
