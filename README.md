@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Kartheekputti/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Kartheekputti/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/Kartheekputti/Leetcode/tree/master/1899-merge-triplets-to-form-target-triplet) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kartheekputti/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Kartheekputti/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/Kartheekputti/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Kartheekputti/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1079-letter-tile-possibilities](https://github.com/Kartheekputti/Leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Kartheekputti/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1844-replace-all-digits-with-characters](https://github.com/Kartheekputti/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kartheekputti/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kartheekputti/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/Kartheekputti/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kartheekputti/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0535-encode-and-decode-tinyurl](https://github.com/Kartheekputti/Leetcode/tree/master/0535-encode-and-decode-tinyurl) |
 | [1079-letter-tile-possibilities](https://github.com/Kartheekputti/Leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Kartheekputti/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kartheekputti/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Kartheekputti/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kartheekputti/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Kartheekputti/Leetcode/tree/master/3731-find-missing-elements) |
@@ -116,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1079-letter-tile-possibilities](https://github.com/Kartheekputti/Leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Kartheekputti/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Kartheekputti/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kartheekputti/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
